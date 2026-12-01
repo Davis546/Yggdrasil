@@ -1,0 +1,11 @@
+YGGDRASIL RPG — CONTINUIDADE V6.3.5 — Voz do Vazio
+
+Projeto HTML/JS, multiplayer Cloudflare Workers + GitHub Davis546/Yggdrasil.
+Use os ZIPs COMPLETO Parte01 a Parte06 (ou todas as partes numeradas disponíveis), extraídos na mesma pasta. Não empilhe patches antigos por cima. O ZIP Atualizacao é para o repositório existente.
+
+Requisitos do usuário: NÃO redesenhar sprites; preservar arte original, ajustar somente orientação/mapeamento de caminhada. Moretti, Sombramante e Mollitiam têm atlas de ações sem vistas completas de costas; falta solucionar isso sem redesenhar. Não voltar a usar direction634.
+Cutscene: prólogo sem alterações; bosses do Vazio 5s; entrada do Explorador 30s; transições de mundo 5s. V01D teste solo direto do Explorador. Epílogo usa a gravação aprovada (public/assets/audio/ending635.mp3) e oito imagens. Falta transcrição literal e alinhamento semântico por fala; títulos são temáticos e cortes aproximados. Não fingir que a transcrição está pronta.
+
+Modos: Jornada Japão/Nórdico, campanha, Boss Rush, Duelo 1v1/2v2, Defesa de Yggdrasil solo/coop. 11 heróis, manter habilidades, balanceamento e rede. Josué com nerf e terceiro ataque circular da V6.3.3.
+
+Validação: npm run test:635. Testes simulados, não teste real no navegador nem deploy. A reconstrução usa V5.1 completa + patches disponíveis; não é clone direto do GitHub.
