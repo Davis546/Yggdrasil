@@ -1,0 +1,5 @@
+# V6.3.5 — Voz do Vazio
+Base V6.3.3 + correções lógicas V6.3.4, sem as folhas redesenhadas rejeitadas. Moretti, Sombramante e Mollitiam conservam os atlas originais de ações, que não têm vistas completas de costas; portanto não é possível corrigir todas as vistas sem produzir arte adicional. Esquerda/direita usam os quadros laterais originais e espelhamento; direção de movimento e mira separadas nos demais.
+Entrada dos bosses 5s (mais apresentação de raiz), Explorador 30s, mudança de mundo 5s, prólogo intacto.
+Epílogo automático após vitória, com MP3 aprovado, oito paisagens ilustradas, pausa/retomar e pular. Mudança de cena pelo relógio do áudio. Os tempos são aproximados, por divisão da duração; os títulos são temáticos, NÃO transcrição nem legendas literais. Falta transcrever o áudio de origem e ajustar os cortes de acordo com as falas; não inventar transcrição.
+A instalação completa é uma reconstrução a partir dos cinco ZIPs V5.1 e patches disponíveis. Extrair todas as partes sobre a mesma pasta. Não substitui backup direto do repositório: arquivos não presentes nos ZIPs não podem ser recuperados.

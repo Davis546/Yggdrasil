@@ -1,5 +1,5 @@
 import {unpackDuel627} from './duel-wire627.mjs?v=627';
-import {createJourneyRuntime622} from './journey-runtime622.mjs?v=627';
+import {createJourneyRuntime622} from './journey-runtime622.mjs?v=635';
 // YGGDRASIL v3.7 PvP — optimised shared online arena with locally predicted input.
 // The host is the authority for damage, cooldowns, positions and the outcome.
 const $ = id => document.getElementById(id);

@@ -15,7 +15,7 @@ change('const gain=Math.max(0,Math.min(a.maxHp-a.hp,a.maxHp*rate));','const gain
 change("cloneHit&&lowFx()?1:4);if(e.hp<=0)","cloneHit&&lowFx()?1:4);if(e.pvpFighter){if(e.hp<=0)player.kills++;return;}if(e.hp<=0)");
 change("player.invuln=player.type==='mollitiam'&&!isNordic()?.18:.76;", "player.invuln=.07;");
 // PvP opponent actors are not AI monsters. Only the original player-side simulation runs.
-const lo=s.indexOf('for(const e of enemies){if(e.hp<=0)continue;eliteTick62(e,dt);');const hi=s.indexOf('for(let i=projectiles.length-1;i>=0;i--){let b=projectiles[i];',lo);if(lo<0||hi<lo)throw Error('Enemy loop anchor');s=s.slice(0,lo)+s.slice(hi);
+const lo=s.indexOf('for(const e of enemies){if(e.hp<=0)continue;if(e.trainingDummy643){trainingTickDummy643(e,dt);continue;}eliteTick62(e,dt);');const hi=s.indexOf('for(let i=projectiles.length-1;i>=0;i--){let b=projectiles[i];',lo);if(lo<0||hi<lo)throw Error('Enemy loop anchor');s=s.slice(0,lo)+s.slice(hi);
 const a=s.indexOf('// After killing the final Oni');const b=s.indexOf('// Boss state machine.',a);if(a<0||b<a)throw Error('wave end anchor');s=s.slice(0,a)+'updateHud();}\n'+s.slice(b);
 change('if(e.hp<=0&&isBossEnemy(e))captureMimicBoss(e);','if(e.hp<=0&&isBossEnemy(e)&&!e.pvpFighter)captureMimicBoss(e);');
 // Movement status applies to player actors too (enemy-side statuses are adapted by the room).

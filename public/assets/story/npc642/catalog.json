@@ -1,0 +1,280 @@
+[
+  {
+    "id": "villager1",
+    "name": "Aiko · florista",
+    "role": "florista",
+    "lines": [
+      "Cultivo flores para o memorial. O vento trouxe pétalas até a praça.",
+      "Quando o sol baixa, guardo os vasos perto da janela."
+    ],
+    "child": false
+  },
+  {
+    "id": "villager2",
+    "name": "Genji · comerciante",
+    "role": "comerciante",
+    "lines": [
+      "Tenho suprimentos para quem viaja pelas montanhas.",
+      "A estrada anda difícil. Cuide dos seus pertences."
+    ],
+    "child": false
+  },
+  {
+    "id": "villager3",
+    "name": "Haruto · viajante",
+    "role": "viajante",
+    "lines": [
+      "Vim pela Estrada Imperial. Há algo estranho perto do castelo.",
+      "Nunca saia da trilha quando a névoa descer."
+    ],
+    "child": false
+  },
+  {
+    "id": "villager4",
+    "name": "Sōta · ancião",
+    "role": "ancião",
+    "lines": [
+      "As montanhas guardam memórias que ninguém mais conta.",
+      "A pressa é inimiga de quem atravessa a floresta."
+    ],
+    "child": false
+  },
+  {
+    "id": "villager5",
+    "name": "Akane · sacerdotisa",
+    "role": "sacerdotisa",
+    "lines": [
+      "Que Amaterasu ilumine seus passos.",
+      "Os sinos protegem o santuário durante a noite."
+    ],
+    "child": false
+  },
+  {
+    "id": "villager6",
+    "name": "Isamu · peregrino",
+    "role": "peregrino",
+    "lines": [
+      "Atravessei três montanhas para chegar ao templo.",
+      "O silêncio da lua é mais sábio do que parece."
+    ],
+    "child": false
+  },
+  {
+    "id": "mother640",
+    "name": "Hana · mãe preocupada",
+    "role": "mãe",
+    "lines": [
+      "Meu filho saiu atrás de uma máscara. Ainda espero seu retorno.",
+      "Toda noite deixo uma lanterna acesa para ele."
+    ],
+    "child": false
+  },
+  {
+    "id": "smith640",
+    "name": "Takeshi · ferreiro",
+    "role": "ferreiro",
+    "lines": [
+      "O ferro está frio. Sem a chama ritual, não consigo trabalhar.",
+      "Um bom aço precisa de paciência, não só de força."
+    ],
+    "child": false
+  },
+  {
+    "id": "elder640",
+    "name": "Masaru · guardião do poço",
+    "role": "guardião",
+    "lines": [
+      "Ouvi uma voz vindo das pedras do poço.",
+      "As pessoas não devem se aproximar da borda à noite."
+    ],
+    "child": false
+  },
+  {
+    "id": "monk640",
+    "name": "Ryōen · monge",
+    "role": "monge",
+    "lines": [
+      "As páginas das orações foram levadas pelo vento.",
+      "Recite uma oração antes de entrar no bosque."
+    ],
+    "child": false
+  },
+  {
+    "id": "merchant640",
+    "name": "Kazuo · mercador da caravana",
+    "role": "mercador",
+    "lines": [
+      "Minha caravana precisa cruzar o norte em segurança.",
+      "Especiarias e tecidos não se transportam sozinhos."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_potter",
+    "name": "Mei · ceramista",
+    "role": "ceramista",
+    "lines": [
+      "Os jarros secam melhor de manhã.",
+      "A argila da margem do rio é excelente."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_guard",
+    "name": "Jin · guarda",
+    "role": "guarda",
+    "lines": [
+      "Vigiarei o portão até o anoitecer.",
+      "Reporte qualquer Oni à capitã Lisa."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_fisher",
+    "name": "Daigo · pescador",
+    "role": "pescador",
+    "lines": [
+      "O rio está calmo hoje.",
+      "Quando a água escurece, volto para casa."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_tailor",
+    "name": "Yumi · costureira",
+    "role": "costureira",
+    "lines": [
+      "Cada tecido conta uma história.",
+      "Remendo as roupas dos guardas depois das patrulhas."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_tea",
+    "name": "Natsumi · dona da casa de chá",
+    "role": "chá",
+    "lines": [
+      "Há chá quente para quem volta da estrada.",
+      "Sente-se um instante e descanse."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_carver",
+    "name": "Osamu · entalhador",
+    "role": "artesão",
+    "lines": [
+      "Faço máscaras de madeira, não as que sussurram.",
+      "Uma boa peça nasce de um galho simples."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_girl",
+    "name": "Koharu · menina da vila",
+    "role": "criança",
+    "lines": [
+      "Você viu as borboletas perto do templo?",
+      "Minha mãe disse para não sair da vila."
+    ],
+    "child": true
+  },
+  {
+    "id": "resident641_boy",
+    "name": "Hikaru · menino da vila",
+    "role": "criança",
+    "lines": [
+      "Um dia vou aprender a usar uma espada de madeira.",
+      "Conheço cada pedra da praça!"
+    ],
+    "child": true
+  },
+  {
+    "id": "resident641_farmer",
+    "name": "Tadashi · agricultor",
+    "role": "agricultor",
+    "lines": [
+      "A colheita não espera o fim das batalhas.",
+      "Se vir um Oni perto dos campos, avise a guarda."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_healer",
+    "name": "Chiyo · herborista",
+    "role": "herborista",
+    "lines": [
+      "Ervas da floresta ajudam a estancar feridas.",
+      "Não colha as flores de brilho roxo."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_scribe",
+    "name": "Fumiko · escriba",
+    "role": "escriba",
+    "lines": [
+      "Registro os relatos de viajantes em pergaminhos.",
+      "A história muda quando alguém a escreve de outra forma."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_lamp",
+    "name": "Saburō · acendedor de lanternas",
+    "role": "lanterneiro",
+    "lines": [
+      "Ao anoitecer, todas as lanternas devem estar acesas.",
+      "A luz afasta o medo, mas não todos os espíritos."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_cook",
+    "name": "Emi · cozinheira",
+    "role": "cozinheira",
+    "lines": [
+      "Preparei arroz para os guardas.",
+      "Não se luta bem com o estômago vazio."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_monk",
+    "name": "Kenshin · aprendiz do templo",
+    "role": "aprendiz",
+    "lines": [
+      "Ainda estou aprendendo os rituais de proteção.",
+      "Ryōen sabe mais sobre os selos antigos."
+    ],
+    "child": false
+  },
+  {
+    "id": "resident641_wood",
+    "name": "Riku · lenhador",
+    "role": "lenhador",
+    "lines": [
+      "As árvores da floresta não são todas comuns.",
+      "Corto apenas madeira caída."
+    ],
+    "child": false
+  },
+  {
+    "id": "lost641",
+    "name": "Yū · criança perdida",
+    "role": "criança",
+    "lines": [
+      "Quero voltar para minha mãe."
+    ],
+    "child": true
+  },
+  {
+    "id": "wounded641",
+    "name": "Kenta · viajante ferido",
+    "role": "viajante",
+    "lines": [
+      "Fui ferido na estrada. Preciso chegar a Hanamura."
+    ],
+    "child": false
+  }
+]
