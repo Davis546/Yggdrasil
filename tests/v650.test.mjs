@@ -10,5 +10,5 @@ run('hitEnemy(enemies[0],30,false,true)');assert.equal(run('training643.hits'),1
 run('training643.active=false;start("loid","japan")');assert.equal(run('testBossMode'),false);assert(run('enemies.every(e=>!e.trainingDummy643)'));
 assert(!src.includes('ranking desativado no offline'));assert(src.includes("fetch('/ranking'"));assert(src.includes("t:'resume',code:coop.room"));
 for(const f of ['public/index.html','public/game.html']){const html=read(f);assert(html.includes('training643.js?v=650')&&html.includes('sino645.js?v=650'));}
-assert(read('public/story.html').includes('story650.js?v=650'));assert(read('public/story650.js').includes('WORLD.sun.npcs=[{id:\'amaterasu\''));
+assert(/story650\.js\?v=(650|651)/.test(read('public/story.html')));assert(read('public/story650.js').includes('WORLD.sun.npcs=[{id:\'amaterasu\''));
 console.log('PASS 650: dummy invulnerável, dano real, isolamento do treino, ranking/reconexão e integração das páginas.');

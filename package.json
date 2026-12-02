@@ -1,6 +1,6 @@
 {
   "name": "yggdrasil-online-cloudflare",
-  "version": "6.5.0",
+  "version": "6.5.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -76,7 +76,8 @@
     "test:633": "npm run test:632 && node tests/v633.test.mjs",
     "test:634": "npm run test:633 && node tests/v634.test.mjs",
     "test:635": "npm run build:622 && node tests/v635.test.mjs && node tests/v632.test.mjs && node tests/duel-v623.test.mjs",
-    "test:650": "npm run build:622 && node tests/v650.test.mjs && node tests/v625.test.mjs && node tests/v632.test.mjs && node tests/v635.test.mjs && node tests/duel-v623.test.mjs"
+    "test:650": "npm run build:622 && node tests/v650.test.mjs && node tests/v625.test.mjs && node tests/v632.test.mjs && node tests/v635.test.mjs && node tests/duel-v623.test.mjs",
+    "test:651": "npm run build:622 && node tests/v651.test.mjs"
   },
   "devDependencies": {
     "wrangler": "^4.50.0"
